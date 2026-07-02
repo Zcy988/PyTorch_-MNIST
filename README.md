@@ -19,4 +19,3 @@ python3 train.py
 
 5 个 epoch 后测试集准确率约 99.1%。
 
-朱纯雨
